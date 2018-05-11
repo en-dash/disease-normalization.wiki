@@ -11,6 +11,8 @@
 - Comparison between the D'Souza terminology and the ones from DNorm: the D'Souza terminology is neither subset nor superset of any of the DNorm terminologies.
 - Comparison between IDs found in the data (train+dev+test, type counts): DNorm 2012 has complete coverage if alternative IDs are considered (thus: the D'Souza terminology doesn't cover all concepts if IDs are taken literally, but maybe their evaluation script used some equivalence table)
 
+The overlap test data can be found [here](attachments/terminology_choice.zip).
+
 ### Notes on ID notation
 - DNorm always uses "MESH:" and "OMIM:" prefixes
 - D'Souza always omits the prefix
