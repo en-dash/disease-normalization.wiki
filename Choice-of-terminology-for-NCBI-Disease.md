@@ -1,7 +1,7 @@
 ### Terminology options for grounding IDs in the NCBI disease dataset
 - For annotating the corpus, the MEDIC vocabulary was used, which combines MeSH and OMIM and is [maintained by CTD](http://ctd.mdibl.org/downloads/#alldiseases). It is being updated monthly.
 - D'Souza et al. include a [terminology file](https://github.com/jennydsuza9/disorder-normalizer/blob/master/ncbi-data/TERMINOLOGY.txt) in their released code, which seems to be derived from some version of MEDIC
-- The DNorm code includes two versions of MEDIC, one from 2012 (when NCBI Disease was released) and another one from 2015.
+- The [DNorm code](https://www.ncbi.nlm.nih.gov/research/bionlp/Tools/dnorm/) includes two versions of MEDIC, one from 2012 (when NCBI Disease was released) and another one from 2015.
 
 ### Notes
 - The DNorm terminologies (which are in the original TSV format provided by CTD) offer an "alternative IDs" field (which has OMIM IDs, as MeSH seems to be preferred).
