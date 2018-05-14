@@ -20,3 +20,4 @@
 Number of mentions: 5145  
 Number of distinct mentions: 1596
 
+[Raw data and script](attachments/coverage-search.zip)
