@@ -1,5 +1,7 @@
 Welcome to the disease-normalization wiki!
 
+→ [Pending tasks](TODO)
+
 Documentation of usage etc.:
 * [Interchange format](interchange-format)
 
