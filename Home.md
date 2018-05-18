@@ -7,4 +7,4 @@ Documentation of usage etc.:
 
 Intermediate (“empirically determined variables”) and other notes:
 * [Choice of terminology](Choice-of-terminology-for-NCBI-Disease)
-* [Using cosine similarity to generate candidates](Coverage-test-with-cosine-similarity)
+* [Testing coverage in candidate generation](Coverage-tests)

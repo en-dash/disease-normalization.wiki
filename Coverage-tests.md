@@ -36,12 +36,14 @@ Same as for cosine similarity, but instead of simstring using another candidate 
 * ties (multiple candidates with the same overlap) are resolved by preferring shorter candidates
 * different values for *n* (number of candidates per mention) are evaluated
 
-| Candidates | Coverage | Coverage (distinct)
-| ---------: | -------- | -------------------
-|          2 |   0.726  | 0.514
-|          4 |   0.751  | 0.550
-|          8 |   0.768  | 0.587
-|         16 |   0.790  | 0.625
-|         32 |   0.806  | 0.664
-|         64 |   0.826  | 0.702
-|        128 |   0.842  | 0.738
+| Candidates | Coverage | Coverage (distinct) |
+| ---------: | -------: | ------------------: |
+|          2 |    0.726 | 0.514 |
+|          4 |    0.751 | 0.550 |
+|          8 |    0.768 | 0.587 |
+|         16 |    0.790 | 0.625 |
+|         32 |    0.806 | 0.664 |
+|         64 |    0.826 | 0.702 |
+|        128 |    0.842 | 0.738 |
+
+[Raw data and script](attachments/coverage-search-sgramfixedset.zip)
