@@ -36,6 +36,8 @@ Same as for cosine similarity, but instead of simstring using another candidate 
 * ties (multiple candidates with the same overlap) are resolved by preferring shorter candidates
 * different values for *n* (number of candidates per mention) are evaluated
 
+### Results
+
 | Candidates | Coverage | Coverage (distinct) |
 | ---------: | -------: | ------------------: |
 |          2 |    0.726 | 0.514 |
