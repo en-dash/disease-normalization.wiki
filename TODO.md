@@ -9,6 +9,6 @@ Status             | Who  | Task
 :white_check_mark: | Lenz | get the CNN to trainable stage
 |                  | Lenz | write prediction logic (feed the CNN and make use of its scores)
 |                  | Lenz | write an evaluation script for NCBI-disease
-|                  | Lenz | implement a Keras layer for the similarity matrix of document and dictionary vector
+:white_check_mark: | Lenz | implement a Keras layer for the similarity matrix of document and dictionary vector
 |                  | Kai  | find a way/data to pretrain the CNN
 |                  | Kai  | use the context of mentions and dictionary entries (definitions?) to improve predictions (eg. addressing ambiuguity)
