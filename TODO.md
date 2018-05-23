@@ -12,3 +12,4 @@ Status             | Who  | Task
 :white_check_mark: | Lenz | [implement a Keras layer for the similarity matrix of document and dictionary vector](../blob/a82bcad56e9592b9f7966f24c6d6821c0105d0b4/src/rank/cnn.py#L113)
 |                  | Kai  | find a way/data to pretrain the CNN
 |                  | Kai  | use the context of mentions and dictionary entries (definitions?) to improve predictions (eg. addressing ambiuguity)
+|                  | Lenz | find out why using `sample_weight` for duplicate removal dramatically increases training loss
