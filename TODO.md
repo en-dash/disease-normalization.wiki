@@ -5,6 +5,7 @@ Status             | Who  | Task
 :white_check_mark: | Lenz | [provisional candidate generation with cosine similarity](Coverage-test-with-cosine-similarity)
 |                  | ?    | extend candidate generation to include synonyms, eg. through embeddings of subword units
 :white_check_mark: | Li   | get access to the ShARe/CLEF dataset
+|                  | Li   | find out how to use the ShARE/CLEF dataset
 |                  | Li   | find out more about using [BPE](https://en.wikipedia.org/wiki/Byte_pair_encoding) for [creating subword units](https://www.aclweb.org/anthology/P/P16/P16-1162.pdf)
 :white_check_mark: | Lenz | get the CNN to trainable stage
 :white_check_mark: | Lenz | write prediction logic (feed the CNN and make use of its scores)
