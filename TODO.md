@@ -15,4 +15,4 @@ Status             | Who  | Task
 |                  | Kai  | use the context of mentions and dictionary entries (definitions?) to improve predictions (eg. addressing ambiuguity)
 :white_check_mark: | Lenz | find out why the number of samples varies slightly from run to run
 :white_check_mark: | Lenz | improve the evaluation script (canonical IDs, unreachable targets)
-|                  | Lenz | write an early-stopping callback based on ranking accuracy
+:white_check_mark: | Li/Lenz | [early-stopping callback](../blob/e9515d0527a9d68dfa1107cdeffdfda5c33955e5/src/rank/callback.py) based on ranking accuracy
