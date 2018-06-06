@@ -55,3 +55,33 @@ All fractional numbers denote coverage.
 | 128 | 0.842 | 0.842 | 0.737 | 0.739 |
 
 [Raw data and script](attachments/coverage-search-sgramfixedset.zip)
+
+
+## Phrase-embedding similarity
+
+### Setup
+
+Same data as above.
+* pretrained word embeddings [provided by Haodi Li et al. 2017](https://github.com/wglassly/cnnormaliztion/raw/master/src/embeddings/vec_50.bin).
+* phrase vectors are obtained by summing or averaging over the word vectors of all words in a mention/dictionary entry
+* candidates are generated with gensim's `KeyedVectors.most_similar` method
+
+### Results
+
+All fractional numbers denote coverage.  
+"sum" and "mean" are two different strategies for combining word vectors into phrase vectors.
+
+| Candidates | sum | mean | sum (distinct) | mean (distinct) |
+| ---: | ----: | ----: | ----: | ----: |
+|    2 | 0.375 | 0.396 | 0.345 | 0.346 |
+|    4 | 0.407 | 0.436 | 0.392 | 0.398 |
+|    8 | 0.485 | 0.512 | 0.447 | 0.450 |
+|   16 | 0.537 | 0.546 | 0.499 | 0.502 |
+|   32 | 0.589 | 0.591 | 0.555 | 0.557 |
+|   64 | 0.637 | 0.639 | 0.614 | 0.616 |
+|  128 | 0.669 | 0.667 | 0.659 | 0.660 |
+|  256 | 0.713 | 0.715 | 0.708 | 0.713 |
+|  512 | 0.772 | 0.774 | 0.764 | 0.766 |
+| 1024 | 0.817 | 0.820 | 0.820 | 0.826 |
+
+[Raw data and script](attachments/coverage-search-phrasevecfixedset.zip)
