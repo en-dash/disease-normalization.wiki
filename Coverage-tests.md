@@ -85,3 +85,30 @@ All fractional numbers denote coverage.
 | 1024 | 0.817 | 0.820 | 0.820 | 0.826 |
 
 [Raw data and script](attachments/coverage-search-phrasevecfixedset.zip)
+
+
+## Phrase-embedding similarity based on subword-units
+
+### Setup
+
+Same as the previous, but the embeddings are trained on subword-units of PubMed abstracts instead of actual words.
+
+### Results
+
+All fractional numbers denote coverage.  
+"sum" and "mean" are two different strategies for combining subword-unit vectors into phrase vectors.
+
+| Candidates | sum | mean | sum (distinct) | mean (distinct) |
+| ---: | ----: | ----: | ----: | ----: |
+|    2 | 0.122 | 0.122 | 0.112 | 0.112 |
+|    4 | 0.144 | 0.144 | 0.140 | 0.141 |
+|    8 | 0.192 | 0.192 | 0.179 | 0.179 |
+|   16 | 0.221 | 0.221 | 0.218 | 0.218 |
+|   32 | 0.258 | 0.259 | 0.267 | 0.268 |
+|   64 | 0.292 | 0.292 | 0.309 | 0.309 |
+|  128 | 0.344 | 0.343 | 0.368 | 0.367 |
+|  256 | 0.418 | 0.418 | 0.425 | 0.424 |
+|  512 | 0.471 | 0.471 | 0.493 | 0.493 |
+| 1024 | 0.550 | 0.550 | 0.565 | 0.565 |
+
+[Raw data and (generalized) script](attachments/coverage-search-phrasevecfixedset-subw.zip)
