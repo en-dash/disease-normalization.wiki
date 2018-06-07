@@ -112,3 +112,26 @@ All fractional numbers denote coverage.
 | 1024 | 0.550 | 0.550 | 0.565 | 0.565 |
 
 [Raw data and (generalized) script](attachments/coverage-search-phrasevecfixedset-subw.zip)
+
+
+## Combined skip-gram and phrase-embedding similarity
+
+### Results
+
+Candidates are taken equally from both generators.
+
+| Candidates | Coverage | Coverage (distinct) |
+| ---: | ----: | ----: |
+|    2 | 0.732 | 0.536 |
+|    4 | 0.762 | 0.581 |
+|    8 | 0.795 | 0.626 |
+|   16 | 0.814 | 0.671 |
+|   32 | 0.833 | 0.718 |
+|   64 | 0.852 | 0.764 |
+|  128 | 0.873 | 0.801 |
+|  256 | 0.888 | 0.830 |
+|  512 | 0.905 | 0.861 |
+| 1024 | 0.917 | 0.891 |
+
+[Raw data and script](attachments/coverage-search-multifixedset.zip)
+
