@@ -18,7 +18,7 @@ The best explanation is always by example:
          'end': 171,
          'text': 'enzyme deficiency',
          'type': 'DiseaseClass',
-         'id': ({'D008661'},),
+         'id': frozenset({'D008661'}),
        }
      ]
    },
@@ -44,9 +44,9 @@ The best explanation is always by example:
 This is the beginning of the dev set of the NCBI disease corpus.
 
 **Note:**
-The ID is embedded in a nested structure, because it doesn't always have a single value.
-In the NCBI disease corpus, there are compound concepts which have multiple IDs separated by "+".
-Also, multpile alternative IDs are sometimes given (separated by "|").
-Therefore, the ID field is represented as a tuple of component IDs (all of which are required for a correct prediction).
-Each component is a set of alternatives (only one of which is required for a correct prediction).
-Most of the time, this is a singleton ("1-tuple") containing a single-member set.
+The ID is embedded in a complex structure, because it doesn't always have a single value (eg. in the NCBI disease corpus, some IDs map to multiple preferred IDs in the MEDIC terminology).
+The structure must be a hashable sequence, such as a `tuple` or `frozenset`, or any custom type that has a `__contains__` method.
+In evaluation, the correctness of a predicted ID is determined through membership test, ie. `prediction_id in reference_id`.
+
+In the NCBI disease corpus, there are composite and multi-concept mentions which have multiple IDs separated by "|" and "+", respectively.
+These are parsed into a custom class that takes care of this.
