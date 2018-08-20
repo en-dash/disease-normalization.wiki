@@ -44,6 +44,18 @@ The best explanation is always by example:
 
 This is the beginning of the dev set of the NCBI disease corpus.
 
+### Offsets
+
+The offsets of a mention are always relative to the start of the section.
+The document offset can be calculated by adding the section offset.
+
+For any given section `sec`, the following should hold:
+```py
+m = sec['mentions'][0]
+start, end = m['start'], m['end']
+assert sec['text'][start:end] == m['text']
+```
+
 ### IDs
 The ID is embedded in a complex structure, because it doesn't always have a single value (eg. in the NCBI disease corpus, some IDs map to multiple preferred IDs in the MEDIC terminology).
 The structure must be a hashable sequence, such as a `tuple` or `frozenset`, or any custom type that has a `__contains__` method.
